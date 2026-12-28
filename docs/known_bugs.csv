@@ -1,0 +1,6 @@
+id,url,summary,handoff_bug,read_level,upstream_status_when_read
+vllm-48898,https://github.com/vllm-project/vllm/issues/48898,NVFP4 padded scale column reads stale memory under torch.compile when K is not 32-aligned,yes,summary,open
+vllm-47847,https://github.com/vllm-project/vllm/issues/47847,BF16 query + FP8 KV + speculative decoding + sliding window gives silently wrong attention,unsure,summary,kernel not fixed
+vllm-42118,https://github.com/vllm-project/vllm/issues/42118,MXFP4 MoE scales not re-laid out after expert-parallel exchange,yes,excerpt,not checked
+vllm-55673,https://github.com/vllm-project/vllm/issues/55673,NVFP4 KV cache: output scale not restored in the fallback conversion,yes,excerpt,fix PR 55670 mentioned
+vllm-63043,https://github.com/vllm-project/vllm/issues/63043,FP8 query scale applied to a BF16 query,yes,excerpt,fix PR 64329 mentioned
