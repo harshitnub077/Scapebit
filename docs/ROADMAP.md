@@ -8,7 +8,7 @@ Work top to bottom. Each stage has a stop rule. The thresholds are our own targe
 - [x] First real target: PyTorch INT4 CPU kernel
 - [ ] Read TensorLean (2612.05654), Ekka (ICML 2026) and Chen (2609.00363) in full; one page of notes each in `docs/notes/`
 - [ ] Grow `docs/known_bugs.csv` to 30 past low-bit bugs, reading each issue in full
-- [ ] Second target: bitsandbytes or llama.cpp
+- [x] Second target: llama.cpp Q4_0 on CPU
 
 **Stop rule:** if fewer than half of the 30 are hand-off bugs, rethink the topic.
 

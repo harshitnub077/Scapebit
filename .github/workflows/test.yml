@@ -9,5 +9,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -e ".[dev]"
+      - run: cmake -S native -B native/build -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build native/build -j --target scapebit_ggml
       - run: ruff check .
       - run: pytest -q

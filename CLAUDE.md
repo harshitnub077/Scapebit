@@ -10,14 +10,16 @@ is already well covered (TensorLean, Revolta). See `docs/research-plan.md`.
 
 ## Commands
 - Install: `pip install -e ".[dev]"`
-- Test: `pytest -q`
+- Build the llama.cpp target: `cmake -S native -B native/build -DCMAKE_BUILD_TYPE=Release && cmake --build native/build -j --target scapebit_ggml`
+- Test: `pytest -q` (llama.cpp tests are skipped until that target is built)
 - Lint: `ruff check .`
-- Sweep: `scapebit --out results/torch_cpu.json`
+- Sweep: `scapebit --out results/torch_cpu.json`, or `scapebit --target llama_cpp --out results/llama_cpp_q4_0.json`
 
 ## Layout
 - `src/scapebit/reference.py`: exact reference, rounding limit, error split
 - `src/scapebit/state.py`: dirty-memory test
 - `src/scapebit/targets/`: one adapter per real kernel
+- `native/`: pinned llama.cpp build and the C wrapper its adapter calls
 - `docs/ROADMAP.md`: what to do next. Tick items off as they finish.
 
 ## Research rules
